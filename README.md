@@ -1,0 +1,1 @@
+# take-a-list-of-numbers-and-find-the-sum-and-average-using-built-in-function-
